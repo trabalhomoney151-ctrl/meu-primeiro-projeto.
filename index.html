@@ -3,12 +3,104 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Vitrine Digital: criação de sites, inteligência artificial, automação WhatsApp e marketing digital.">
-<title>Vitrine Digital | Soluções Digitais</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vitrine Digital | Sites, IA e Automação WhatsApp</title>
+<meta name="description" content="Vitrine Digital: criação de sites, páginas de vendas, inteligência artificial, automação WhatsApp e marketing digital.">
 <style>
-/* ===== TEMA NATAL ===== */
+:root{--bg:#080d1c;--bg2:#10182c;--card:#151f35;--line:#293750;--txt:#fff;--mut:#c4c9d8;--acc:#45e0b0;--acc2:#7c6cff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:70px;height:100%}
+*{margin:0;padding:0;box-sizing:inherit}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 8%;background:rgba(16,24,44,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-weight:bold;font-size:20px;color:var(--acc);letter-spacing:.5px}
+nav a{color:var(--mut);text-decoration:none;margin-left:22px;font-size:14px}
+nav a:hover{color:var(--acc)}
+.btn{display:inline-block;background:var(--acc);color:#081321;text-decoration:none;padding:14px 26px;border-radius:8px;font-weight:bold;border:2px solid var(--acc);cursor:pointer;font-size:15px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.out{background:transparent;color:var(--acc)}
+.hero{text-align:center;padding:90px 8% 70px;background:linear-gradient(135deg,#10182c,#29205c)}
+.hero h1{font-size:42px;line-height:1.2;margin-bottom:18px}
+.hero h1 span{color:var(--acc)}
+.hero p{color:var(--mut);max-width:600px;margin:0 auto 30px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.stats{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin-top:50px}
+.stats b{display:block;font-size:28px;color:var(--acc)}
+.stats small{color:var(--mut)}
+section{padding:70px 8%;text-align:center}
+section.alt{background:var(--bg2)}
+h2{font-size:30px;margin-bottom:10px}
+.sub{color:var(--mut);max-width:560px;margin:0 auto 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;text-align:left}
+.card{background:var(--card);padding:28px 22px;border-radius:12px;border:1px solid var(--line)}
+.card h3{color:var(--acc);margin-bottom:10px;font-size:18px}
+.card p{color:var(--mut);font-size:15px}
+.num{width:42px;height:42px;border-radius:50%;background:var(--acc);color:#081321;font-weight:bold;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.demo{display:flex;flex-direction:column;gap:12px}
+.demo .tag{font-size:12px;color:var(--acc2);font-weight:bold;text-transform:uppercase;letter-spacing:1px}
+.demo .btn{padding:10px 16px;font-size:14px;text-align:center}
+.stars{color:#ffc857;letter-spacing:2px;margin-bottom:10px}
+.who{margin-top:14px;font-size:14px;color:#fff}
+.who small{display:block;color:#929db2}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:0 auto 12px;max-width:720px;text-align:left}
+summary{cursor:pointer;font-weight:bold}
+details p{color:var(--mut);margin-top:10px;font-size:15px}
+.final{background:linear-gradient(135deg,#29205c,#10182c)}
+footer{text-align:center;padding:28px 8%;color:#929db2;font-size:13px;border-top:1px solid var(--line)}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:bold;padding:14px 20px;border-radius:50px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+@media(max-width:700px){nav{display:none}.hero h1{font-size:30px}.hero{padding:60px 6% 50px}section{padding:50px 6%}}
+.mv{display:none}body.vm #home{display:none}body.vm .mv{display:block}
+.mh{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;background:rgba(16,24,44,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.mh a.back{color:var(--acc);text-decoration:none;font-weight:bold;font-size:14px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px;text-align:left}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:14px}
+.mc h3{font-size:18px}.mc p{color:var(--mut);font-size:14px}
+.mc .row{display:flex;gap:10px;flex-wrap:wrap}.mc .btn{padding:10px 16px;font-size:13px}
+.mk{border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.12);background:var(--b);color:var(--f);font-size:12px;box-shadow:0 10px 30px rgba(0,0,0,.35);text-align:left}
+.mk .bar{display:flex;align-items:center;gap:5px;padding:8px 10px;background:#e5e7eb;color:#6b7280;font-size:10px}
+.mk .bar i{width:8px;height:8px;border-radius:50%;background:#9ca3af;display:block}
+.mk .bar span{margin-left:8px;background:#fff;border-radius:10px;padding:2px 10px;flex:1}
+.mk .nv{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid rgba(128,128,128,.2)}
+.mk .nv b{color:var(--a);font-size:14px}.mk .nv span{opacity:.7;font-size:10px}
+.mk .hr{padding:26px 16px;text-align:center;background:var(--hb)}
+.mk .hr h4{font-size:17px;margin-bottom:6px;color:var(--hf)}
+.mk .hr p{opacity:.85;font-size:11px;margin-bottom:12px;color:var(--hf)}
+.mk .hr u{text-decoration:none;display:inline-block;background:var(--a);color:var(--ac);padding:7px 14px;border-radius:6px;font-weight:bold;font-size:11px}
+.mk .pr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px}
+.mk .pr div{background:rgba(128,128,128,.12);border-radius:8px;padding:10px 4px;text-align:center;border:1px solid rgba(128,128,128,.18)}
+.mk .pr s{display:block;text-decoration:none;font-size:26px;margin-bottom:4px}
+.mk .pr b{display:block;font-size:10px}.mk .pr small{color:var(--a);font-weight:bold;font-size:11px}
+.mk .ft{padding:9px;text-align:center;font-size:10px;opacity:.85;border-top:1px solid rgba(128,128,128,.2)}
+.mk .an{background:var(--a);color:var(--ac);text-align:center;padding:6px;font-weight:bold;font-size:10px}
+.mk .pr div{position:relative}
+.mk .pr em{display:block;font-style:normal;text-decoration:line-through;opacity:.6;font-size:9px}
+.mk .bg{position:absolute;top:4px;left:4px;background:var(--a);color:var(--ac);font-size:8px;padding:1px 5px;border-radius:8px;font-weight:bold}
+.mk .pr .sc{display:block;color:#dc2626;font-size:9px;font-weight:bold;margin-top:2px}
+.mk .rv{padding:8px 14px;font-size:10px;text-align:center;background:rgba(128,128,128,.1)}
+.md{display:none;position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.88);padding:calc(16px + env(safe-area-inset-top,0px)) 4% 20px;overflow:auto}
+.md.on{display:block}.md .in{max-width:900px;margin:0 auto}
+.md .x{display:block;margin:0 0 12px auto;background:var(--acc);color:#081321;border:0;border-radius:8px;padding:10px 18px;font-weight:bold;cursor:pointer}
+.md .mk{zoom:1.15}
+@media(min-width:800px){.md .mk{zoom:1.8}}
+</style>
+</head>
+<body><script>
+(function(){
+var h=document.getElementById('home');if(!h)return;
+var wa='https://wa.me/5562981034768?text='+encodeURIComponent('Olá! Quero a promoção de Natal da Vitrine Digital.');
+var b=document.createElement('div');
+b.innerHTML='<div class="xb">🎄 Promoção de Natal: condição especial para criar seu site até 25/12 🎁<a href="'+wa+'" target="_blank" rel="noopener">Quero aproveitar</a></div><div class="xl"></div>';
+var f=document.createDocumentFragment();while(b.firstChild)f.appendChild(b.firstChild);h.insertBefore(f,h.firstChild);
+var t=h.querySelector('.hero h1');
+if(t){var x=document.createElement('div');x.className='xt';x.textContent='🎄 Especial de Natal · Boas festas!';t.parentNode.insertBefore(x,t)}
+document.querySelectorAll('.logo').forEach(function(l){l.textContent='🎄 '+l.textContent});
+document.querySelectorAll('footer').forEach(function(e){e.textContent+=' · 🎅 Boas festas e um ótimo 2027!'});
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+ for(var i=0;i<28;i++){var n=document.createElement('div');n.className='sn';n.textContent='❄';
+  n.style.left=Math.random()*100+'vw';n.style.fontSize=(10+Math.random()*14)+'px';
+  n.style.animationDuration=(7+Math.random()*9)+'s';n.style.animationDelay=(-Math.random()*12)+'s';
+  document.body.appendChild(n)}
+}
+})();/* ===== TEMA NATAL ===== */
 :root{--acc:#ffd166;--acc2:#ff6b6b;--bg:#0b1a12;--bg2:#12261a;--card:#162b1f;--line:#34503f}
 .btn,.mh a.back{color:#3b0a0a}.btn.out,.mh a.back{color:var(--acc)}
 .btn{background:linear-gradient(135deg,#ffd166,#f4a62a);border-color:#ffd166}
@@ -31,207 +123,172 @@ animation:tw 1.4s ease-in-out infinite alternate}
 .xt{display:inline-block;border:1px solid var(--acc);color:var(--acc);padding:4px 14px;border-radius:20px;font-size:13px;margin-bottom:16px}
 .sn{position:fixed;top:-20px;color:#fff;pointer-events:none;z-index:40;opacity:.85;animation:fall linear infinite}
 @keyframes fall{to{transform:translateY(110vh) translateX(40px)}}
-
-body {<script>
-(function(){
-var h=document.getElementById('home');if(!h)return;
-var wa='https://wa.me/5562981034768?text='+encodeURIComponent('Olá! Quero a promoção de Natal da Vitrine Digital.');
-var b=document.createElement('div');
-b.innerHTML='<div class="xb">🎄 Promoção de Natal: condição especial para criar seu site até 25/12 🎁<a href="'+wa+'" target="_blank" rel="noopener">Quero aproveitar</a></div><div class="xl"></div>';
-var f=document.createDocumentFragment();while(b.firstChild)f.appendChild(b.firstChild);h.insertBefore(f,h.firstChild);
-var t=h.querySelector('.hero h1');
-if(t){var x=document.createElement('div');x.className='xt';x.textContent='🎄 Especial de Natal · Boas festas!';t.parentNode.insertBefore(x,t)}
-document.querySelectorAll('.logo').forEach(function(l){l.textContent='🎄 '+l.textContent});
-document.querySelectorAll('footer').forEach(function(e){e.textContent+=' · 🎅 Boas festas e um ótimo 2027!'});
-if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
- for(var i=0;i<28;i++){var n=document.createElement('div');n.className='sn';n.textContent='❄';
-  n.style.left=Math.random()*100+'vw';n.style.fontSize=(10+Math.random()*14)+'px';
-  n.style.animationDuration=(7+Math.random()*9)+'s';n.style.animationDelay=(-Math.random()*12)+'s';
-  document.body.appendChild(n)}
-}
-})();
 </script>
 
-header {
-  padding: 25px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #10182c;
-}
-
-.logo {
-  font-size: 22px;
-  font-weight: bold;
-  color: #45e0b0;
-}
-
-.hero {
-  text-align: center;
-  padding: 90px 20px;
-  background: linear-gradient(135deg, #10182c, #29205c);
-}
-
-.hero h1 {
-  font-size: 38px;
-  margin-bottom: 20px;
-}
-
-.hero h1 span {
-  color: #45e0b0;
-}
-
-.hero p {
-  color: #c4c9d8;
-  max-width: 550px;
-  margin: 0 auto 30px;
-  line-height: 1.7;
-}
-
-.btn {
-  display: inline-block;
-  background: #45e0b0;
-  color: #081321;
-  text-decoration: none;
-  padding: 15px 25px;
-  border-radius: 8px;
-  font-weight: bold;
-}
-
-section {
-  padding: 60px 8%;
-  text-align: center;
-}
-
-h2 {
-  margin-bottom: 30px;
-  font-size: 28px;
-}
-
-.services {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.card {
-  background: #151f35;
-  padding: 30px 20px;
-  border-radius: 12px;
-  border: 1px solid #293750;
-}
-
-.card h3 {
-  color: #45e0b0;
-  margin-bottom: 15px;
-}
-
-.card p {
-  color: #c4c9d8;
-  line-height: 1.6;
-}
-
-.contact {
-  background: #10182c;
-}
-
-.contact p {
-  margin-bottom: 25px;
-  color: #c4c9d8;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #929db2;
-  font-size: 13px;
-}
-
-@media (max-width: 600px) {
-  .hero h1 {
-    font-size: 30px;
-  }
-}
-</style>
-</head>
-
-<body>
-
+<div id="home">
 <header>
   <div class="logo">VITRINE DIGITAL</div>
+  <nav>
+    <a href="#servicos">Serviços</a>
+    <a href="#demonstrativos">Demonstrativos</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#faq">Dúvidas</a>
+  </nav>
 </header>
 
 <div class="hero">
-  <h1>Sua empresa merece<br>
-  estar no <span>digital.</span></h1>
-
-  <p>
-    Criamos soluções digitais para ajudar
-    empresas e profissionais a conquistar
-    mais clientes e crescer na internet.
-  </p>
-
-  <a href="#servicos" class="btn">
-    Conheça nossos serviços
-  </a>
+  <h1>Sua empresa merece<br>estar no <span>digital.</span></h1>
+  <p>Criamos sites, páginas de vendas e automações de WhatsApp para ajudar negócios e profissionais a conquistar mais clientes na internet.</p>
+  <div class="cta">
+    <a href="#demonstrativos" class="btn">Ver demonstrativos</a>
+    <a href="https://wa.me/5562981034768?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Vitrine%20Digital%20e%20quero%20um%20or%C3%A7amento." class="btn out">Pedir orçamento</a>
+  </div>
+  <div class="stats">
+    <div><b>100%</b><small>Adaptado ao celular</small></div>
+    <div><b>Rápido</b><small>Entrega ágil</small></div>
+    <div><b>Suporte</b><small>Direto no WhatsApp</small></div>
+  </div>
 </div>
 
 <section id="servicos">
   <h2>Nossas soluções</h2>
-
-  <div class="services">
-
-    <div class="card">
-      <h3>🌐 Criação de sites</h3>
-      <p>
-        Sites modernos, profissionais
-        e adaptados para celulares.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>🤖 Inteligência Artificial</h3>
-      <p>
-        Soluções inteligentes para
-        automatizar tarefas e atendimentos.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>📲 Automação WhatsApp</h3>
-      <p>
-        Atendimento e processos
-        automatizados para empresas.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>🛒 Marketing Digital</h3>
-      <p>
-        Estratégias para divulgar
-        produtos, serviços e negócios.
-      </p>
-    </div>
-
+  <p class="sub">Tudo o que seu negócio precisa para ser encontrado e vender mais.</p>
+  <div class="grid">
+    <div class="card"><h3>🌐 Criação de sites</h3><p>Sites modernos, rápidos e profissionais, otimizados para celular e para aparecer no Google.</p></div>
+    <div class="card"><h3>📄 Páginas de vendas</h3><p>Páginas focadas em conversão, com botão de WhatsApp e textos que convencem o cliente a agir.</p></div>
+    <div class="card"><h3>🤖 Inteligência Artificial</h3><p>Soluções com IA para automatizar tarefas, responder dúvidas e ganhar tempo no dia a dia.</p></div>
+    <div class="card"><h3>📲 Automação WhatsApp</h3><p>Atendimento automático, respostas rápidas e organização de contatos para não perder vendas.</p></div>
+    <div class="card"><h3>🛒 Marketing Digital</h3><p>Estratégias para divulgar produtos, serviços e atrair clientes todos os dias.</p></div>
+    <div class="card"><h3>🎨 Identidade visual</h3><p>Cores, logo e visual consistentes para sua marca passar mais confiança.</p></div>
   </div>
 </section>
 
-<section class="contact" id="contato">
-  <h2>Vamos crescer juntos?</h2>
-
-  <p>
-    Entre em contato e conheça nossas soluções.
-  </p>
-
-  <a href="https://wa.me/5562981034768" class="btn">
-    Fale com a Vitrine Digital
-  </a>
+<section class="alt" id="como-funciona">
+  <h2>Como funciona</h2>
+  <p class="sub">Um processo simples, do primeiro contato até o site no ar.</p>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><h3>Conversa</h3><p>Você nos conta sobre seu negócio e o que deseja alcançar.</p></div>
+    <div class="card"><div class="num">2</div><h3>Demonstrativo</h3><p>Mostramos uma prévia de como seu site pode ficar.</p></div>
+    <div class="card"><div class="num">3</div><h3>Ajustes</h3><p>Fazemos as alterações até ficar do jeito que você quer.</p></div>
+    <div class="card"><div class="num">4</div><h3>No ar</h3><p>Publicamos seu site e acompanhamos você depois.</p></div>
+  </div>
 </section>
 
-<footer>
-  © 2026 Vitrine Digital. Todos os direitos reservados.
-</footer>
+<section id="demonstrativos">
+  <h2>Demonstrativos</h2>
+  <p class="sub">Veja exemplos de modelos para diferentes tipos de negócio. Clique e peça o seu demonstrativo.</p>
+  <div class="grid">
+    <div class="card demo"><span class="tag">Beleza</span><h3>Salões de beleza</h3><p>Cabelo, barbearia, unhas e estética com agendamento pelo WhatsApp.</p><a class="btn" href="#modelos-salao">Ver modelos</a></div>
+    <div class="card demo"><span class="tag">Moda</span><h3>Lojas de roupas</h3><p>Vitrine de coleções, promoções e compra pelo WhatsApp.</p><a class="btn" href="#modelos-roupas">Ver modelos</a></div>
+    <div class="card demo"><span class="tag">Alimentação</span><h3>Delivery e restaurantes</h3><p>Cardápio digital com pedidos direto no WhatsApp.</p><a class="btn" href="#modelos-delivery">Ver modelos</a></div>
+    <div class="card demo"><span class="tag">Comércio</span><h3>Outras lojas</h3><p>Eletrônicos, decoração, pet shop e muito mais.</p><a class="btn" href="#modelos-lojas">Ver modelos</a></div>
+    <div class="card demo"><span class="tag">Serviços</span><h3>Profissionais autônomos</h3><p>Apresente seu trabalho, mostre resultados e receba contatos.</p><a class="btn" href="#modelos-autonomo">Ver modelos</a></div>
+    <div class="card demo"><span class="tag">Infoprodutos</span><h3>Páginas de vendas</h3><p>Estrutura de alta conversão para cursos e mentorias.</p><a class="btn" href="#modelos-vendas">Ver modelos</a></div>
+  </div>
+</section>
+
+<section class="alt" id="avaliacoes">
+  <h2>O que dizem nossos clientes</h2>
+  <p class="sub">Exemplos de avaliações. Substitua pelos depoimentos reais dos seus clientes.</p>
+  <div class="grid">
+    <div class="card"><div class="stars">★★★★★</div><p>“Eu só tinha o link do WhatsApp e hoje tenho uma página bonita para mandar aos clientes. Passa muito mais confiança e as pessoas já chegam sabendo meus preços.”</p><div class="who">Carla M.<small>Cabeleireira</small></div></div>
+    <div class="card"><div class="stars">★★★★★</div><p>“Atendimento rápido e sem enrolação. Expliquei o que eu queria e em poucos dias já estava tudo no ar, do jeitinho que imaginei.”</p><div class="who">Rafael S.<small>Dono de loja</small></div></div>
+    <div class="card"><div class="stars">★★★★★</div><p>“O que mais gostei foi poder ver uma prévia antes de fechar. Fiz dois ajustes e ficou ótimo. Recomendo para quem quer começar no digital.”</p><div class="who">Juliana P.<small>Manicure e designer de unhas</small></div></div>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Perguntas frequentes</h2>
+  <p class="sub">Tire suas principais dúvidas.</p>
+  <details><summary>Quanto tempo leva para o site ficar pronto?</summary><p>Depende do tamanho do projeto, mas páginas simples costumam ser entregues em poucos dias após o envio das informações.</p></details>
+  <details><summary>Posso ver um exemplo antes de contratar?</summary><p>Sim! Clique em “Ver demonstrativo” e fale com a gente no WhatsApp para receber uma prévia.</p></details>
+  <details><summary>O site funciona bem no celular?</summary><p>Sim. Todos os nossos sites são criados para funcionar perfeitamente em celulares, tablets e computadores.</p></details>
+  <details><summary>Como faço o pagamento?</summary><p>Combinamos tudo pelo WhatsApp, com formas de pagamento simples e seguras.</p></details>
+</section>
+
+<section class="final" id="contato">
+  <h2>Vamos crescer juntos?</h2>
+  <p class="sub">Chame no WhatsApp, conte sobre seu negócio e receba um demonstrativo sem compromisso.</p>
+  <div class="cta">
+    <a href="https://wa.me/5562981034768?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Vitrine%20Digital." class="btn">Falar no WhatsApp</a>
+    <a href="#demonstrativos" class="btn out">Ver demonstrativos</a>
+  </div>
+</section>
+
+<footer>© 2026 Vitrine Digital. Todos os direitos reservados.</footer>
+</div>
+
+<div class="mv" id="modelos">
+  <div class="mh"><div class="logo">VITRINE DIGITAL</div><a class="back" href="#demonstrativos">← Voltar ao site</a></div>
+  <section>
+    <h2 id="mt">Modelos de sites</h2>
+    <p class="sub" id="ms"></p>
+    <div class="mgrid" id="mg"></div>
+  </section>
+  <section class="final">
+    <h2>Não achou o seu nicho?</h2>
+    <p class="sub">Criamos um modelo exclusivo para o seu negócio, com suas cores, produtos e a sua marca.</p>
+    <a class="btn" href="https://wa.me/5562981034768?text=Ol%C3%A1!%20Quero%20um%20site%20personalizado%20para%20minha%20loja." target="_blank" rel="noopener">Pedir modelo personalizado</a>
+  </section>
+  <footer>© 2026 Vitrine Digital. Todos os direitos reservados.</footer>
+</div>
+
+<div class="md" id="md"><div class="in"><button class="x" id="mx" type="button">Fechar ✕</button><div id="mb"></div></div></div>
+
+<script>
+(function(){
+var T=[
+{g:'salao',n:'Barber Club',tag:'Barbearia',d:'Visual forte e masculino, com agenda e combos.',b:'#0f0f0f',f:'#f2f2f2',a:'#d4a017',ac:'#111',hb:'linear-gradient(135deg,#2b2b2b,#0f0f0f)',hf:'#fff',ff:'Arial,Helvetica,sans-serif',h:'Corte e barba com estilo',s:'Agende seu horário e saia na régua',c:'Agendar horário',i:[['💈','Corte masculino','R$ 45,00'],['🧔','Barba completa','R$ 35,00'],['✂️','Combo corte + barba','R$ 70,00']],ft:'✔ Agenda pelo WhatsApp  ✔ Sem fila  ✔ Ambiente climatizado',sc:['Restam 3 horários','Mais agendado','Última vaga hoje']},
+{g:'salao',n:'Nails & Glow',tag:'Unhas e estética',d:'Visual delicado, com serviços e agendamento fácil.',b:'#fdf4ff',f:'#3b1c4a',a:'#a21caf',ac:'#fff',hb:'linear-gradient(135deg,#f5d0fe,#fdf4ff)',hf:'#3b1c4a',ff:'Georgia,serif',h:'Unhas e estética que encantam',s:'Alongamento, design e cuidados com horário marcado',c:'Quero agendar',i:[['💅','Alongamento em gel','R$ 120,00'],['🧖','Limpeza de pele','R$ 90,00'],['👁️','Design de sobrancelha','R$ 40,00']],ft:'✔ Agende pelo WhatsApp  ✔ Profissionais certificadas',sc:['Restam 3 horários','Mais agendado','Última vaga hoje']},
+{g:'roupas',n:'Boutique Elegance',tag:'Moda feminina',d:'Visual sofisticado para coleções femininas.',b:'#fffaf5',f:'#3a2a22',a:'#b45309',ac:'#fff',hb:'linear-gradient(135deg,#fde8d0,#fffaf5)',hf:'#3a2a22',ff:'Georgia,serif',h:'Elegância em cada detalhe',s:'Moda feminina para o trabalho, festas e todo dia',c:'Ver coleção',i:[['👗','Vestido Midi','R$ 189,90'],['👚','Blusa de Seda','R$ 119,90'],['👜','Bolsa Estruturada','R$ 159,90']],ft:'✔ Troca grátis  ✔ Pix com 10% off  ✔ Envio para todo o Brasil'},
+{g:'roupas',n:'Kids Moda',tag:'Moda infantil',d:'Visual alegre e colorido para roupas infantis.',b:'#f0f9ff',f:'#0c4a6e',a:'#f97316',ac:'#fff',hb:'linear-gradient(135deg,#bae6fd,#f0f9ff)',hf:'#0c4a6e',ff:'Arial,Helvetica,sans-serif',h:'Moda infantil cheia de alegria',s:'Roupinhas confortáveis para brincar e crescer',c:'Comprar agora',i:[['👕','Conjunto Verão','R$ 79,90'],['👗','Vestidinho','R$ 69,90'],['🧢','Boné Kids','R$ 29,90']],ft:'✔ Troca fácil  ✔ Pix com desconto  ✔ Entrega rápida'},
+{g:'delivery',n:'Forno Dourado',tag:'Pizzaria',d:'Visual quente e apetitoso, focado em pedidos rápidos.',b:'#1c1917',f:'#fafaf9',a:'#ef4444',ac:'#fff',hb:'linear-gradient(135deg,#7f1d1d,#1c1917)',hf:'#fff',ff:'Arial,Helvetica,sans-serif',h:'Pizza quentinha em 30 minutos',s:'Massa artesanal e entrega rápida na sua porta',c:'Pedir agora',i:[['🍕','Pizza Calabresa','R$ 49,90'],['🧀','Pizza 4 Queijos','R$ 59,90'],['🥤','Refri 2L','R$ 12,00']],ft:'✔ Entrega rápida  ✔ Pix e cartão  ✔ Pedido pelo WhatsApp',sc:['Promo só hoje','Mais pedida','Quase acabando']},
+{g:'autonomo',n:'Fit Coach',tag:'Personal trainer',d:'Visual de alta energia para treinos e consultorias.',b:'#0a0a0a',f:'#f5f5f5',a:'#22c55e',ac:'#052e16',hb:'linear-gradient(135deg,#14532d,#0a0a0a)',hf:'#fff',ff:'Arial,Helvetica,sans-serif',h:'Transforme seu corpo com acompanhamento de verdade',s:'Treinos personalizados presenciais e online',c:'Quero começar',i:[['🏋️','Treino presencial','R$ 250,00'],['📱','Consultoria online','R$ 149,90'],['🥗','Plano alimentar','R$ 99,90']],ft:'✔ Avaliação inicial  ✔ Resultados reais  ✔ Suporte no WhatsApp',sc:['Restam 3 vagas','Mais procurado','Vagas acabando']},
+{g:'autonomo',n:'Lente Studio',tag:'Fotógrafa',d:'Visual limpo e elegante para portfólio e orçamentos.',b:'#fafaf9',f:'#292524',a:'#be123c',ac:'#fff',hb:'linear-gradient(135deg,#e7e5e4,#fafaf9)',hf:'#292524',ff:'Georgia,serif',h:'Momentos que viram memórias eternas',s:'Ensaios, eventos e fotos profissionais',c:'Pedir orçamento',i:[['📸','Ensaio individual','R$ 350,00'],['👰','Cobertura de evento','R$ 1.200,00'],['👨‍👩‍👧','Pacote família','R$ 490,00']],ft:'✔ Entrega rápida  ✔ Fotos editadas  ✔ Agenda pelo WhatsApp',sc:['Restam 3 datas','Mais escolhido','Última data do mês']},
+{g:'vendas',n:'Curso Online Pro',tag:'Curso digital',d:'Página de alta conversão para cursos e treinamentos.',b:'#0b1220',f:'#e8eefc',a:'#f59e0b',ac:'#111',hb:'linear-gradient(135deg,#1e3a8a,#0b1220)',hf:'#fff',ff:'Arial,Helvetica,sans-serif',h:'Aprenda do zero e comece a lucrar',s:'Método passo a passo com suporte e certificado',c:'Quero me inscrever',i:[['🎓','Curso completo','R$ 197,00'],['🎁','Bônus mentoria','R$ 97,00'],['📚','E-book de brinde','R$ 27,00']],ft:'✔ Garantia de 7 dias  ✔ Acesso imediato  ✔ Suporte no WhatsApp',sc:['Restam 7 vagas','Mais de 200 alunos','Preço sobe em breve']},
+{g:'vendas',n:'Mentoria Elite',tag:'Mentoria',d:'Página premium para mentorias e consultorias.',b:'#14091f',f:'#f5f3ff',a:'#a855f7',ac:'#fff',hb:'linear-gradient(135deg,#4c1d95,#14091f)',hf:'#fff',ff:'Georgia,serif',h:'Mentoria individual para escalar seus resultados',s:'Acompanhamento direto e estratégia sob medida',c:'Aplicar para a vaga',i:[['🚀','Mentoria 3 meses','R$ 997,00'],['💬','Plano mensal','R$ 397,00'],['📞','Sessão avulsa','R$ 147,00']],ft:'✔ Vagas limitadas  ✔ Acompanhamento direto  ✔ Garantia',sc:['Restam 5 vagas','Mais escolhida','Turma quase cheia']},
+{g:'roupas',n:'Moda Urbana',tag:'Loja de roupas',d:'Visual elegante e escuro, vitrine de lançamentos e coleções.',b:'#111214',f:'#f5f5f5',a:'#ff5a5f',ac:'#fff',hb:'linear-gradient(135deg,#2a1a1c,#111214)',hf:'#fff',ff:'Georgia,serif',h:'Nova coleção chegou',s:'Peças exclusivas com frete grátis acima de R$ 199',c:'Comprar agora',i:[['👕','Camiseta Oversized','R$ 89,90'],['🧥','Jaqueta Jeans','R$ 249,90'],['👟','Tênis Street','R$ 299,90']],ft:'✔ Troca grátis  ✔ Pix com 10% off  ✔ Entrega rápida'},
+{g:'lojas',n:'Tech Store',tag:'Eletrônicos',d:'Layout moderno, focado em destaque de produtos e ofertas.',b:'#0b1220',f:'#e8eefc',a:'#3b82f6',ac:'#fff',hb:'linear-gradient(135deg,#12307a,#0b1220)',hf:'#fff',ff:'Arial,Helvetica,sans-serif',h:'Tecnologia com preço justo',s:'Fones, relógios e acessórios com garantia',c:'Ver ofertas',i:[['🎧','Fone Bluetooth','R$ 159,90'],['⌚','Smartwatch Pro','R$ 349,90'],['📱','Capa Premium','R$ 49,90']],ft:'✔ 12x sem juros  ✔ Garantia  ✔ Suporte no WhatsApp'},
+{g:'salao',n:'Studio Bella',tag:'Salão e estética',d:'Visual delicado, com serviços, produtos e agendamento fácil.',b:'#fff7f9',f:'#3a2330',a:'#c2185b',ac:'#fff',hb:'linear-gradient(135deg,#fde4ec,#fff7f9)',hf:'#3a2330',ff:'Georgia,serif',h:'Realce a sua beleza',s:'Cabelo, unhas e estética com horário marcado',c:'Agendar horário',i:[['💇','Corte e escova','R$ 80,00'],['💅','Manicure','R$ 45,00'],['🧴','Kit hidratação','R$ 69,90']],ft:'✔ Agende pelo WhatsApp  ✔ Profissionais certificadas'},
+{g:'delivery',n:'Sabor & Cia',tag:'Delivery e restaurante',d:'Cardápio digital com pedidos direto no WhatsApp.',b:'#fffaf3',f:'#3b2a1a',a:'#ea580c',ac:'#fff',hb:'linear-gradient(135deg,#fed7aa,#fffaf3)',hf:'#3b2a1a',ff:'Arial,Helvetica,sans-serif',h:'Fome? Peça agora!',s:'Lanches, pizzas e bebidas entregues quentinhas',c:'Ver cardápio',i:[['🍔','Burger Artesanal','R$ 29,90'],['🍕','Pizza Grande','R$ 54,90'],['🥤','Refri 2L','R$ 12,00']],ft:'✔ Entrega rápida  ✔ Pedido pelo WhatsApp  ✔ Pix'},
+{g:'lojas',n:'Casa & Decor',tag:'Decoração',d:'Clima acolhedor e sofisticado para móveis e itens de casa.',b:'#f6f1e9',f:'#3a2f25',a:'#7a5c3e',ac:'#fff',hb:'linear-gradient(135deg,#e6d9c6,#f6f1e9)',hf:'#3a2f25',ff:'Georgia,serif',h:'Sua casa com mais estilo',s:'Decoração e móveis selecionados para cada ambiente',c:'Conhecer produtos',i:[['🛋️','Poltrona Confort','R$ 899,00'],['🪴','Vaso Decorativo','R$ 79,90'],['🕯️','Vela Aromática','R$ 39,90']],ft:'✔ Frete para todo o Brasil  ✔ Compra segura'},
+{g:'lojas',n:'Pet Amigo',tag:'Pet shop',d:'Visual alegre e confiável para produtos e serviços pet.',b:'#f0fdf6',f:'#10372a',a:'#059669',ac:'#fff',hb:'linear-gradient(135deg,#bbf7d0,#f0fdf6)',hf:'#10372a',ff:'Arial,Helvetica,sans-serif',h:'Cuidado para quem você ama',s:'Rações, brinquedos, banho e tosa com carinho',c:'Agendar banho',i:[['🐶','Ração Premium','R$ 129,90'],['🦴','Petiscos','R$ 19,90'],['🧸','Brinquedo','R$ 24,90']],ft:'✔ Banho e tosa  ✔ Entrega no bairro  ✔ Atendimento no WhatsApp'}
+];
+function mk(t){
+  var BD=['-23%','MAIS VENDIDO','ÚLTIMAS UNIDADES'],SC=t.sc||['Restam só 3','12 pessoas vendo agora','Quase esgotado'];
+  function old(s){var n=parseFloat(s.replace('R$ ','').replace('.','').replace(',','.'));return 'R$ '+(n*1.3).toFixed(2).replace('.',',')}
+  var p=t.i.map(function(x,k){return '<div><span class="bg">'+BD[k]+'</span><s>'+x[0]+'</s><b>'+x[1]+'</b><em>'+old(x[2])+'</em><small>'+x[2]+'</small><span class="sc">'+SC[k]+'</span></div>'}).join('');
+  return '<div class="mk" style="--b:'+t.b+';--f:'+t.f+';--a:'+t.a+';--ac:'+t.ac+';--hb:'+t.hb+';--hf:'+t.hf+';font-family:'+t.ff+'">'
+  +'<div class="bar"><i></i><i></i><i></i><span>www.'+t.n.toLowerCase().replace(/[^a-z]/g,'')+'.com.br</span></div>'
+  +'<div class="an">🔥 Oferta de hoje · termina em <span class="cd">--:--:--</span></div>'
+  +'<div class="nv"><b>'+t.n+'</b><span>Início · Produtos · Contato</span><span>🛒</span></div>'
+  +'<div class="hr"><h4>'+t.h+'</h4><p>'+t.s+'</p><u>'+t.c+'</u></div>'
+  +'<div class="pr">'+p+'</div><div class="rv">⭐⭐⭐⭐⭐ “Chegou rápido e superou minha expectativa!” · cliente verificado</div><div class="ft">'+t.ft+'</div></div>';
+}
+var g=document.getElementById('mg');
+function draw(gr){g.innerHTML=T.map(function(t,k){if(t.g!==gr)return '';
+  var l='https://wa.me/5562981034768?text='+encodeURIComponent('Quero um site no modelo '+t.n+' para o meu negócio.');
+  return '<div class="mc">'+mk(t)+'<h3>'+t.n+' <small style="color:#45e0b0;font-size:12px">· '+t.tag+'</small></h3><p>'+t.d+'</p><div class="row"><button class="btn out" type="button" data-k="'+k+'">Ver em tela cheia</button><a class="btn" target="_blank" rel="noopener" href="'+l+'">Quero este modelo</a></div></div>';
+}).join('');}
+var md=document.getElementById('md'),mb=document.getElementById('mb');
+g.addEventListener('click',function(e){var b=e.target.closest('button[data-k]');if(!b)return;mb.innerHTML=mk(T[+b.getAttribute('data-k')]);md.classList.add('on');});
+function close(){md.classList.remove('on');}
+document.getElementById('mx').addEventListener('click',close);
+md.addEventListener('click',function(e){if(e.target===md)close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+function tick(){var n=new Date(),e=new Date(n);e.setHours(23,59,59,999);var s=Math.max(0,Math.floor((e-n)/1000)),q=function(x){return String(x).padStart(2,'0')};var t=q(Math.floor(s/3600))+':'+q(Math.floor(s%3600/60))+':'+q(s%60);document.querySelectorAll('.cd').forEach(function(c){c.textContent=t});}
+tick();setInterval(tick,1000);
+var vm=false;
+var G={salao:['Modelos de sites para salões de beleza','Veja como o seu salão pode ficar, com serviços, agenda e gatilhos que lotam seus horários.'],roupas:['Modelos de sites para lojas de roupas','Veja como a sua loja de roupas pode ficar, com vitrine, promoções e gatilhos de compra.'],delivery:['Modelos de sites para delivery e restaurantes','Cardápio digital com pedidos pelo WhatsApp e gatilhos que aumentam suas vendas.'],lojas:['Modelos de sites para lojas','Eletrônicos, decoração e pet shop: veja exemplos de lojas prontas para vender.'],autonomo:['Modelos de sites para profissionais autônomos','Apresente seu trabalho e receba contatos e agendamentos direto no celular.'],vendas:['Modelos de páginas de vendas','Páginas de alta conversão para cursos, mentorias e produtos digitais.']};
+function route(){var h=location.hash.slice(1),m=/^modelos-(\w+)$/.exec(h),n=!!(m&&G[m[1]]);
+ if(n){draw(m[1]);document.getElementById('mt').textContent=G[m[1]][0];document.getElementById('ms').textContent=G[m[1]][1]+' Toque em Ver em tela cheia para ampliar e em Quero este modelo para falar com a gente.';}
+ vm=n;document.body.classList.toggle('vm',n);close();
+ var el=!n&&h?document.getElementById(h):null;if(el){el.scrollIntoView()}else{window.scrollTo(0,0)}}
+window.addEventListener('hashchange',route);route();
+})();
+</script>
+
+<a class="wa" href="https://wa.me/5562981034768?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Vitrine%20Digital." target="_blank" rel="noopener">💬 WhatsApp</a>
 
 </body>
 </html>
-
