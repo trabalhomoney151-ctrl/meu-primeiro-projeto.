@@ -8,17 +8,49 @@
 <title>Vitrine Digital | Soluções Digitais</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+/* ===== TEMA NATAL ===== */
+:root{--acc:#ffd166;--acc2:#ff6b6b;--bg:#0b1a12;--bg2:#12261a;--card:#162b1f;--line:#34503f}
+.btn,.mh a.back{color:#3b0a0a}.btn.out,.mh a.back{color:var(--acc)}
+.btn{background:linear-gradient(135deg,#ffd166,#f4a62a);border-color:#ffd166}
+.btn.out{background:transparent}
+.hero{background:linear-gradient(135deg,#0f2a1d,#6b1414)}
+.final{background:linear-gradient(135deg,#6b1414,#0f2a1d)}
+.num{color:#3b0a0a}
+.card{border-top:3px solid #d42426}
+.card:nth-child(even){border-top-color:#2f9e5b}
+header,.mh{border-bottom:2px solid #d42426;background:rgba(11,26,18,.96)}
+.xb{background:linear-gradient(90deg,#b91c1c,#166534);text-align:center;padding:9px 12px;font-size:14px;font-weight:bold;color:#fff}
+.xb a{color:#ffd166;margin-left:8px;text-decoration:underline}
+.xl{height:16px;background:
+radial-gradient(circle at 10px 8px,#ff4d4d 4px,transparent 5px) 0 0/80px 16px repeat-x,
+radial-gradient(circle at 30px 8px,#ffd166 4px,transparent 5px) 0 0/80px 16px repeat-x,
+radial-gradient(circle at 50px 8px,#3ddc84 4px,transparent 5px) 0 0/80px 16px repeat-x,
+radial-gradient(circle at 70px 8px,#5ac8fa 4px,transparent 5px) 0 0/80px 16px repeat-x;
+animation:tw 1.4s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.55}to{opacity:1}}
+.xt{display:inline-block;border:1px solid var(--acc);color:var(--acc);padding:4px 14px;border-radius:20px;font-size:13px;margin-bottom:16px}
+.sn{position:fixed;top:-20px;color:#fff;pointer-events:none;z-index:40;opacity:.85;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) translateX(40px)}}
 
-body {
-  font-family: Arial, sans-serif;
-  background: #080d1c;
-  color: white;
+body {<script>
+(function(){
+var h=document.getElementById('home');if(!h)return;
+var wa='https://wa.me/5562981034768?text='+encodeURIComponent('Olá! Quero a promoção de Natal da Vitrine Digital.');
+var b=document.createElement('div');
+b.innerHTML='<div class="xb">🎄 Promoção de Natal: condição especial para criar seu site até 25/12 🎁<a href="'+wa+'" target="_blank" rel="noopener">Quero aproveitar</a></div><div class="xl"></div>';
+var f=document.createDocumentFragment();while(b.firstChild)f.appendChild(b.firstChild);h.insertBefore(f,h.firstChild);
+var t=h.querySelector('.hero h1');
+if(t){var x=document.createElement('div');x.className='xt';x.textContent='🎄 Especial de Natal · Boas festas!';t.parentNode.insertBefore(x,t)}
+document.querySelectorAll('.logo').forEach(function(l){l.textContent='🎄 '+l.textContent});
+document.querySelectorAll('footer').forEach(function(e){e.textContent+=' · 🎅 Boas festas e um ótimo 2027!'});
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+ for(var i=0;i<28;i++){var n=document.createElement('div');n.className='sn';n.textContent='❄';
+  n.style.left=Math.random()*100+'vw';n.style.fontSize=(10+Math.random()*14)+'px';
+  n.style.animationDuration=(7+Math.random()*9)+'s';n.style.animationDelay=(-Math.random()*12)+'s';
+  document.body.appendChild(n)}
 }
+})();
+</script>
 
 header {
   padding: 25px 8%;
